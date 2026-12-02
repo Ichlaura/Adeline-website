@@ -3,7 +3,6 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { invitations } from "../data/invitations";
 import {
-  countrySettings,
   type CountryCode,
 } from "../data/countries";
 import "../styles/OrderPage.css";
@@ -97,7 +96,6 @@ function OrderPage() {
     (localStorage.getItem("adelina-country") as CountryCode) || "co";
 
   const text = orderText[currentCountry];
-  const settings = countrySettings[currentCountry];
 
   const [selectedPlan, setSelectedPlan] =
     useState<Plan | null>(null);
@@ -127,17 +125,14 @@ function OrderPage() {
     {
       id: "basic" as Plan,
       name: text.basic,
-      price: settings.pricing.basic,
     },
     {
       id: "standard" as Plan,
       name: text.standard,
-      price: settings.pricing.standard,
     },
     {
       id: "premium" as Plan,
       name: text.premium,
-      price: settings.pricing.premium,
     },
   ];
 
@@ -205,9 +200,7 @@ function OrderPage() {
                 >
                   <h3>{plan.name}</h3>
 
-                  <p className="order-plan-price">
-                    {plan.price}
-                  </p>
+                  
 
                   <button
                     type="button"

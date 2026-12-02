@@ -4,7 +4,6 @@ export type Invitation = {
   title: string;
   category: string;
   country: CountryCode;
-  price: string;
   closedImage: string;
   openImage: string;
   keywords?: string[];
@@ -22,7 +21,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Butterfly",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Blush Butterfly close.webp",
     openImage: "/Blush Butterfly open ENG.webp",
     keywords: ["mariposa", "blush", "quinceañera", "rosa", "pink", "butterfly"]
@@ -32,7 +30,6 @@ export const usaInvitations: Invitation[] = [
     title: "Royal Garden",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Royal Garden close.webp",
     openImage: "/Royal Garden open ENG.webp",
     keywords: ["jardín", "royal", "quinceañera", "vino tinto", "rojo", "burgundy", "libelula"]
@@ -41,7 +38,6 @@ export const usaInvitations: Invitation[] = [
     title: "Green Elegance",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Green Elegance close.webp",
     openImage: "/Green Elegance open ENG.webp",
     keywords: ["esmeralda", "quinceañera", "verde", "Green"]
@@ -50,7 +46,6 @@ export const usaInvitations: Invitation[] = [
     title: "Golden Dreams",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Golden Dreams close.webp",
     openImage: "/Golden Dreams open ENG.webp",
     keywords: ["dorado", "sueños", "quinceañera", "amarillo", "gold", "yellow", "maiposa", "butterfly"]
@@ -59,7 +54,6 @@ export const usaInvitations: Invitation[] = [
     title: "Rosa Imperial",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Rosa Imperial close.webp",
     openImage: "/Rosa Imperial open ENG.webp",
     keywords: ["rosa", "imperial", "quinceañera", "red", "rojo", "rose"]
@@ -68,7 +62,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Serenity",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Blue Serenity close.webp",
     openImage: "/Blue Serenity open ENG.webp",
     keywords: ["azul", "serenidad", "quinceañera"]
@@ -77,7 +70,6 @@ export const usaInvitations: Invitation[] = [
     title: "Golden Elegance",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Golden Elegance close.webp",
     openImage: "/Golden Elegance open ENG.webp",
     keywords: ["dorado", "elegancia", "quinceañera"]
@@ -86,7 +78,6 @@ export const usaInvitations: Invitation[] = [
     title: "Ivory Bloom",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Ivory Bloom close.webp",
     openImage: "/Ivory Bloom open ENG.webp",
     keywords: ["marfil", "flor", "quinceañera"]
@@ -95,7 +86,6 @@ export const usaInvitations: Invitation[] = [
     title: "Purple Elegance",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Purple Elegance close.webp",
     openImage: "/Purple Elegance open ENG.webp",
   },
@@ -103,7 +93,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Dream",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Blue Dream close.webp",
     openImage: "/Blue Dream open ENG.webp",
     keywords: ["azul", "azul rey", "quinceañera"]
@@ -112,7 +101,6 @@ export const usaInvitations: Invitation[] = [
     title: "Pink Blossom",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Pink Blossom close.webp",
     openImage: "/Pink Blossom open ENG.webp",
     keywords: ["mariposa", "blush", "quinceañera"]
@@ -122,7 +110,6 @@ export const usaInvitations: Invitation[] = [
     title: "Ivory Cream",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Ivory Cream close.webp",
     openImage: "/Ivory Cream open ENG.webp",
     keywords: ["marfil", "crema", "quinceañera"]
@@ -131,7 +118,6 @@ export const usaInvitations: Invitation[] = [
     title: "Black Diamond",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Black Diamond close.webp",
     openImage: "/Black Diamond open ENG.webp",
     keywords: ["black", "diamond", "quinceañera", "negro"]
@@ -140,7 +126,6 @@ export const usaInvitations: Invitation[] = [
     title: "Sunflower Bloom",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Sunflower Bloom close.webp",
     openImage: "/Sunflower Bloom open ENG.webp",
     keywords: ["girasol", "sunflower", "quinceañera", "amarillo", "yellow"]
@@ -149,7 +134,6 @@ export const usaInvitations: Invitation[] = [
     title: "Royal Violet",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Royal Violet close.webp",
     openImage: "/Royal Violet open ENG.webp",
     keywords: ["princesa", "morada", "quinceañera", "purpura"]
@@ -158,7 +142,6 @@ export const usaInvitations: Invitation[] = [
     title: "Ivory Blue",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Ivory Blue close.webp",
     openImage: "/Ivory Blue open ENG.webp",
     keywords: ["marfil", "azul", "quinceañera"]
@@ -167,7 +150,6 @@ export const usaInvitations: Invitation[] = [
     title: "Emerald Quinceañera",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Emerald Quinceañera close.webp",
     openImage: "/Emerald Quinceañera open ENG.webp",
     keywords: ["esmeralda", "quinceañera", "verde", "Green"]
@@ -176,7 +158,6 @@ export const usaInvitations: Invitation[] = [
     title: "Ivory Purple",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Ivory Purple close.webp",
     openImage: "/Ivory Purple open ENG.webp",
     keywords: ["marfil", "morada", "quinceañera"]
@@ -186,7 +167,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Princess",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Blush Princess close.webp",
     openImage: "/Blush Princess open ENG.webp",
     keywords: ["princesa", "blush", "quinceañera"]
@@ -195,7 +175,6 @@ export const usaInvitations: Invitation[] = [
     title: "Lavender Dream",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Lavender Dream close.webp",
     openImage: "/Lavender Dream open ENG.webp",
     keywords: ["princesa", "blush", "quinceañera"]
@@ -204,7 +183,6 @@ export const usaInvitations: Invitation[] = [
     title: "Ivory Green",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Ivory Green close.webp",
     openImage: "/Ivory Green open ENG.webp",
     keywords: ["marfil", "verde", "quinceañera"]
@@ -213,7 +191,6 @@ export const usaInvitations: Invitation[] = [
     title: "Red Ruby",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Red Ruby close.webp",
     openImage: "/Red Ruby open ENG.webp",
     keywords: ["rojo", "ruby", "quinceañera", "red"]
@@ -222,7 +199,6 @@ export const usaInvitations: Invitation[] = [
     title: "Green Serenity",
     category: "Quinceañera",
     country: "us",
-    price: "$49",
     closedImage: "/Green Serenity close.webp",
     openImage: "/Green Serenity open ENG.webp",
     keywords: ["verde", "serenidad", "quinceañera", "green"]
@@ -231,7 +207,6 @@ export const usaInvitations: Invitation[] = [
     title: "Unicorn Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Unicorn Party close.webp",
     openImage: "/Unicorn Party open foto ENG.webp",
   },
@@ -239,7 +214,6 @@ export const usaInvitations: Invitation[] = [
     title: "Unicorn Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Unicorn Party close.webp",
     openImage: "/Unicorn Party open ENG.webp",
     keywords: ["unicornio", "fiesta", "cumpleaños"]
@@ -248,7 +222,6 @@ export const usaInvitations: Invitation[] = [
     title: "Soccer Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Soccer Party close.webp",
     openImage: "/Soccer Party open ENG.webp",
     keywords: ["fútbol", "fiesta", "cumpleaños"]
@@ -257,7 +230,6 @@ export const usaInvitations: Invitation[] = [
     title: "Little Chef",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Little Chef close.webp",
     openImage: "/Little Chef open ENG.webp",
     keywords: ["chef", "cocina", "fiesta", "cumpleaños"]
@@ -266,7 +238,6 @@ export const usaInvitations: Invitation[] = [
     title: "Dinosaur Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Dinosaur Party close.webp",
     openImage: "/Dinosaur Party open ENG.webp",
     keywords: ["dinosaurio", "fiesta", "cumpleaños"]
@@ -275,7 +246,6 @@ export const usaInvitations: Invitation[] = [
     title: "Princess Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Princess Party close.webp",
     openImage: "/Princess Party open foto ENG.webp",
     keywords: ["princesa", "fiesta", "cumpleaños"]
@@ -284,7 +254,6 @@ export const usaInvitations: Invitation[] = [
     title: "Princess Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Princess Party close.webp",
     openImage: "/Princess Party open ENG.webp",
     keywords: ["princesa", "fiesta", "cumpleaños"]
@@ -293,7 +262,6 @@ export const usaInvitations: Invitation[] = [
     title: "Fairy Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Fairy Party close.webp",
     openImage: "/Fairy Party open ENG.webp",
     keywords: ["hada", "fiesta", "cumpleaños"]
@@ -303,7 +271,6 @@ export const usaInvitations: Invitation[] = [
     title: "Cars Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Cars Party close.webp",
     openImage: "/Cars Party open ENG.webp",
     keywords: ["coches", "autos", "fiesta", "cumpleaños"]
@@ -312,7 +279,6 @@ export const usaInvitations: Invitation[] = [
     title: "Animals Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Animals Party close.webp",
     openImage: "/Animals Party open ENG.webp",
     keywords: ["animales", "fiesta", "cumpleaños"]
@@ -321,7 +287,6 @@ export const usaInvitations: Invitation[] = [
     title: "Basketball Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Basketball Party close.webp",
     openImage: "/Basketball Party open ENG.webp",
     keywords: ["baloncesto", "basketball", "fiesta", "cumpleaños"]
@@ -332,7 +297,6 @@ export const usaInvitations: Invitation[] = [
   title: "Mermaid Party",
   category: "Kids Birthdays",
   country: "us",
-  price: "$39",
   closedImage: "/Mermaid Party close.webp",
   openImage: "/Mermaid Party open foto ENG.webp",
   keywords: [
@@ -352,7 +316,6 @@ export const usaInvitations: Invitation[] = [
     title: "Super Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Super Party close.webp",
     openImage: "/Super Party open ENG.webp",
     keywords: ["super", "fiesta", "cumpleaños", "Heroes", "superhéroes"]
@@ -362,7 +325,6 @@ export const usaInvitations: Invitation[] = [
     title: "Robot Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Robot Party close.webp",
     openImage: "/Robot Party open ENG.webp",
     keywords: ["robot", "fiesta", "cumpleaños"]
@@ -371,7 +333,6 @@ export const usaInvitations: Invitation[] = [
     title: "Spa Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Spa Party close.webp",
     openImage: "/Spa Party open ENG.webp",
     keywords: ["spa", "fiesta", "cumpleaños"]
@@ -380,7 +341,6 @@ export const usaInvitations: Invitation[] = [
     title: "Speed Racer",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Speed Racer close.webp",
     openImage: "/Speed Racer open ENG.webp",
     keywords: ["carros", "fiesta", "cumpleaños", "carrera", "speed", "car", "racer","cars",]
@@ -389,7 +349,6 @@ export const usaInvitations: Invitation[] = [
     title: "Hawaii Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Hawaii Party close.webp",
     openImage: "/Hawaii Party open ENG.webp",
     keywords: ["hawaii", "fiesta", "cumpleaños"]
@@ -398,7 +357,6 @@ export const usaInvitations: Invitation[] = [
     title: "Aloha Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Aloha Party close.webp",
     openImage: "/Aloha Party open ENG cumple.webp",
     keywords: ["hawaii", "fiesta", "cumpleaños"]
@@ -407,7 +365,6 @@ export const usaInvitations: Invitation[] = [
     title: "Magical Bunny",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Magical Bunny close.webp",
     openImage: "/Magical Bunny open ENG.webp",
     keywords: ["conejo", "bunny", "magical", "fiesta", "cumpleaños"]
@@ -416,7 +373,6 @@ export const usaInvitations: Invitation[] = [
     title: "Magic Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Magic Party close.webp",
     openImage: "/Magic Party open ENG.webp",
     keywords: ["magia", "magic", "fiesta", "cumpleaños"]
@@ -425,7 +381,6 @@ export const usaInvitations: Invitation[] = [
     title: "Soccer Star",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Soccer Star close.webp",
     openImage: "/Soccer Star open ENG.webp",
     keywords: ["fútbol", "soccer", "estrella", "fiesta", "cumpleaños"]
@@ -434,7 +389,6 @@ export const usaInvitations: Invitation[] = [
     title: "Little Cowboy",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Little Cowboy close.webp",
     openImage: "/Little Cowboy open ENG.webp",
     keywords: ["cowboy", "vaquero", "fiesta", "cumpleaños"]
@@ -443,7 +397,6 @@ export const usaInvitations: Invitation[] = [
     title: "Cowboy Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Cowboy Party close.webp",
     openImage: "/Cowboy Party open ENG.webp",
     keywords: ["cowboy", "vaquero", "fiesta", "cumpleaños"]
@@ -452,7 +405,6 @@ export const usaInvitations: Invitation[] = [
     title: "Rock Star Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Rock Star Party close.webp",
     openImage: "/Rock Star Party open ENG.webp",
     keywords: ["rock", "star", "fiesta", "cumpleaños"]
@@ -461,7 +413,6 @@ export const usaInvitations: Invitation[] = [
     title: "Pool Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Pool Party close.webp",
     openImage: "/Pool Party open ENG.webp",
     keywords: ["pool", "party", "birthday"]
@@ -470,7 +421,6 @@ export const usaInvitations: Invitation[] = [
     title: "Fairy Garden",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Fairy Garden close.webp",
     openImage: "/Fairy Garden open.webp",
     keywords: ["hada", "fairy", "jardín", "fiesta", "cumpleaños"]
@@ -479,7 +429,6 @@ export const usaInvitations: Invitation[] = [
     title: "Motorcycle",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Motorcycle close.webp",
     openImage: "/Motorcycle open ENG.webp",
     keywords: ["moto", "motorcycle", "fiesta", "cumpleaños"]
@@ -488,7 +437,6 @@ export const usaInvitations: Invitation[] = [
     title: "Cute Kittens",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Cute Kittens close.webp",
     openImage: "/Cute Kittens open ENG.webp",
     keywords: ["gatitos", "kittens", "fiesta", "cumpleaños"]
@@ -497,7 +445,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Doggy",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Blue Doggy close.webp",
     openImage: "/Blue Doggy open ENG.webp",
     keywords: ["perrito", "doggy", "fiesta", "cumpleaños"]
@@ -506,7 +453,6 @@ export const usaInvitations: Invitation[] = [
     title: "Outer Space",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Outer Space close.webp",
     openImage: "/Outer Space open ENG.webp",
     keywords: ["espacio", "space", "fiesta", "cumpleaños"]
@@ -515,7 +461,6 @@ export const usaInvitations: Invitation[] = [
     title: "Purple Dino",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Purple Dino close.webp",
     openImage: "/Purple Dino open ENG.webp",
     keywords: ["dinosaurio", "dino", "fiesta", "cumpleaños"]
@@ -524,7 +469,6 @@ export const usaInvitations: Invitation[] = [
     title: "Science Lab",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Science Lab close.webp",
     openImage: "/Science Lab open ENG.webp",
     keywords: ["ciencia", "science", "fiesta", "cumpleaños"]
@@ -533,7 +477,6 @@ export const usaInvitations: Invitation[] = [
     title: "Pirate Legacy",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Pirate Legacy close.webp",
     openImage: "/Pirate Legacy open ENG.webp",
     keywords: ["pirata", "pirates", "fiesta", "cumpleaños"]
@@ -542,7 +485,6 @@ export const usaInvitations: Invitation[] = [
     title: "Choo Choo Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Choo Choo Party close.webp",
     openImage: "/Choo Choo Party open.webp",
     keywords: ["pirata", "pirates", "fiesta", "cumpleaños"]
@@ -551,7 +493,6 @@ export const usaInvitations: Invitation[] = [
     title: "Art Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Art Party close.webp",
     openImage: "/Art Party open ENG.webp",
     keywords: ["arte", "art", "fiesta", "Birthdays"]
@@ -560,7 +501,6 @@ export const usaInvitations: Invitation[] = [
     title: "My First Race",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/My First Race close.webp",
     openImage: "/My First Race open ENG.webp",
     keywords: ["carro", "race", "car", "Birthdays"]
@@ -569,7 +509,6 @@ export const usaInvitations: Invitation[] = [
     title: "Under the Sea",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Under the Sea close.webp",
     openImage: "/Under the Sea open ENG.webp",
     keywords: ["sea", "mar", "pez", "cumpleaños", "under the sea", "ocean", "acuario","peces","fish"]
@@ -578,7 +517,6 @@ export const usaInvitations: Invitation[] = [
     title: "Cinema Party",
     category: "Kids Birthdays",
     country: "us",
-    price: "$39",
     closedImage: "/Cinema Party close.webp",
     openImage: "/Cinema Party open ENG.webp",
     keywords: ["cinema", "cinema party", "cine", "cumpleaños", "pelicula", "actor", "movie","Hollywood"]
@@ -587,7 +525,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Teddy",
     category: "Baby Shower",
     country: "us",
-    price: "$39",
     closedImage: "/Blue Teddy close.webp",
     openImage: "/Blue Teddy open ENG.webp",
     keywords: ["osito", "teddy", "fiesta", "Baby Shower"]
@@ -596,7 +533,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Teddy",
     category: "Baby Shower",
     country: "us",
-    price: "$39",
     closedImage: "/Blush Teddy close.webp",
     openImage: "/Blush Teddy open ENG.webp",
     keywords: ["osito", "teddy", "fiesta", "Baby Shower"]
@@ -605,7 +541,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush & Gold",
     category: "Baby Shower",
     country: "us",
-    price: "$39",
     closedImage: "/Blush & Gold close.webp",
     openImage: "/Blush & Gold open ENG.webp",
     keywords: ["blush", "gold", "fiesta", "Baby Shower"]
@@ -614,7 +549,6 @@ export const usaInvitations: Invitation[] = [
     title: "Baby Bloom",
     category: "Baby Shower",
     country: "us",
-    price: "$39",
     closedImage: "/Baby Bloom close.webp",
     openImage: "/Baby Bloom open ENG.webp",
     keywords: ["baby", "bloom", "fiesta", "Baby Shower"]
@@ -623,7 +557,6 @@ export const usaInvitations: Invitation[] = [
     title: "Baby Blue",
     category: "Baby Shower",
     country: "us",
-    price: "$39",
     closedImage: "/Baby Blue close.webp",
     openImage: "/Baby Blue open ENG.webp",
     keywords: ["baby", "blue", "fiesta", "Baby Shower"]
@@ -633,7 +566,6 @@ export const usaInvitations: Invitation[] = [
     title: "Christmas Evergreen",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Christmas Evergreen close.webp",
     openImage: "/Christmas Evergreen open ENG.webp",
     keywords: ["navidad", "christmas", "fiesta", "Celebrations"]
@@ -643,7 +575,6 @@ export const usaInvitations: Invitation[] = [
     title: "Halloween",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Halloween close.webp",
     openImage: "/Halloween open ENG.webp",
     keywords: ["halloween", "fantasía", "fiesta", "Celebrations"]
@@ -652,7 +583,6 @@ export const usaInvitations: Invitation[] = [
     title: "Christmas Wishes",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Christmas Wishes close.webp",
     openImage: "/Christmas Wishes open ENG.webp",
     keywords: ["navidad", "christmas", "fiesta", "Celebrations"]
@@ -661,7 +591,6 @@ export const usaInvitations: Invitation[] = [
     title: "Bachelorette party",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Bachelorette party close.webp",
     openImage: "/Bachelorette party open ENG.webp",
     keywords: ["Bride", "Bride to Be", "despedida", "soltera", "Bachelorette"]
@@ -670,7 +599,6 @@ export const usaInvitations: Invitation[] = [
     title: "Orange Halloween",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Orange Halloween close.webp",
     openImage: "/Orange Halloween open ENG.webp",
     keywords: ["halloween", "naranja", "fiesta"]
@@ -679,7 +607,6 @@ export const usaInvitations: Invitation[] = [
     title: "Bride to Be Bash",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Bride to Be Bash close.webp",
     openImage: "/Bride to Be Bash open ENG.webp",
     keywords: ["Bride", "Bride to Be", "despedida", "soltera", "Bachelorette"]
@@ -688,7 +615,6 @@ export const usaInvitations: Invitation[] = [
     title: "Groom Night",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Groom Night close.webp",
     openImage: "/Groom Night open ENG.webp",
     keywords: ["Groom", "Groom to Be", "despedida", "soltero", "Bachelorette"]
@@ -697,7 +623,6 @@ export const usaInvitations: Invitation[] = [
     title: "Aloha Party",
     category: "Parties & Celebrations",
     country: "us",
-    price: "$39",
     closedImage: "/Aloha Party close.webp",
     openImage: "/Aloha Party open ENG.webp",
     keywords: ["hawaii", "fiesta", "cumpleaños"]
@@ -706,7 +631,6 @@ export const usaInvitations: Invitation[] = [
     title: "Silk Blessing",
     category: "First Communion & Baptism",
     country: "us",
-    price: "$39",
     closedImage: "/Silk Blessing close.webp",
     openImage: "/Silk Blessing open ENG.webp",
     keywords: ["seda", "bendición", "fiesta", "First Communio"]
@@ -715,7 +639,6 @@ export const usaInvitations: Invitation[] = [
   title: "Golden Blessing",
   category: "First Communion & Baptism",
   country: "us",
-  price: "$39",
   closedImage: "/Golden Blessing close.webp",
   openImage: "/Golden Blessing open ENG.webp",
   keywords: ["oro", "bendición", "fiesta", "First Communio"]
@@ -724,7 +647,6 @@ export const usaInvitations: Invitation[] = [
   title: "Divine Grace",
   category: "First Communion & Baptism",
   country: "us",
-  price: "$39",
   closedImage: "/Divine Grace close.webp",
   openImage: "/Divine Grace open foto ENG.webp",
   keywords: ["divina", "gracia", "fiesta", "First Communio"]
@@ -733,7 +655,6 @@ export const usaInvitations: Invitation[] = [
   title: "Divine Grace",
   category: "First Communion & Baptism",
   country: "us",
-  price: "$39",
   closedImage: "/Divine Grace close.webp",
   openImage: "/Divine Grace open ENG.webp",
   keywords: ["divina", "gracia", "fiesta", "First Communio"]
@@ -743,7 +664,6 @@ export const usaInvitations: Invitation[] = [
     title: "Waters of Grace",
     category: "First Communion & Baptism",
     country: "us",
-    price: "$39",
     closedImage: "/Waters of Grace close.webp",
     openImage: "/Waters of Grace open ENG.webp",
     keywords: ["aguas", "gracia", "fiesta", "First Communio"]
@@ -752,7 +672,6 @@ export const usaInvitations: Invitation[] = [
     title: "Olive Communion",
     category: "First Communion & Baptism",
     country: "us",
-    price: "$39",
     closedImage: "/Olive Communion close.webp",
     openImage: "/Olive Communion open foto ENG.webp",
     keywords: ["olivo", "comunión", "bautismo", "fiesta", "First Communio"]
@@ -761,7 +680,6 @@ export const usaInvitations: Invitation[] = [
     title: "Olive Communion",
     category: "First Communion & Baptism",
     country: "us",
-    price: "$39",
     closedImage: "/Olive Communion close.webp",
     openImage: "/Olive Communion open ENG.webp",
     keywords: ["olivo", "comunión", "bautismo", "fiesta", "First Communio"]
@@ -770,7 +688,6 @@ export const usaInvitations: Invitation[] = [
     title: "A Blessed Beginning",
     category: "First Communion & Baptism",
     country: "us",
-    price: "$39",
     closedImage: "/A Blessed Beginning close.webp",
     openImage: "/A Blessed Beginning open ENG.webp",
     keywords: ["bendición", "comunión", "bautismo", "fiesta", "First Communion & Baptism"]
@@ -779,7 +696,6 @@ export const usaInvitations: Invitation[] = [
   title: "Precious Moment",
   category: "Gender Reveal",
   country: "pe",
-  price: "$39",
   closedImage: "/Precious Moment close.webp",
   openImage: "/Precious Moment open ENG.webp",
   keywords: ["sorpresa", "regalo", "fiesta", "Gender Reveal"]
@@ -789,7 +705,6 @@ export const usaInvitations: Invitation[] = [
   title: "A Little Surprise",
   category: "Gender Reveal",
   country: "us",
-  price: "$39",
   closedImage: "/A Little Surprise close.webp",
   openImage: "/A Little Surprise open ENG.webp",
   keywords: ["sorpresa", "regalo", "fiesta", "Gender Reveal"]
@@ -799,7 +714,6 @@ export const usaInvitations: Invitation[] = [
   title: "Kitty Reveal",
   category: "Gender Reveal",
   country: "us",
-  price: "$39",
   closedImage: "/Kitty Reveal close.webp",
   openImage: "/Kitty Reveal open ENG.webp",
   keywords: ["gatito", "revelación", "fiesta", "Gender Reveal"]
@@ -808,7 +722,6 @@ export const usaInvitations: Invitation[] = [
   title: "Little Secret",
   category: "Gender Reveal",
   country: "us",
-  price: "$39",
   closedImage: "/Little Secret close.webp",
   openImage: "/Little Secret open ENG.webp",
   keywords: ["sorpresa", "regalo", "fiesta", "cumpleaños","revelacion de genero"]
@@ -817,7 +730,6 @@ export const usaInvitations: Invitation[] = [
   title: "Sky & Blush",
   category: "Gender Reveal",
   country: "us",
-  price: "$39",
   closedImage: "/Sky & Blush close.webp",
   openImage: "/Sky & Blush open ENG.webp",
   keywords: ["cielo", "blush", "fiesta", "Gender Reveal"]
@@ -826,7 +738,6 @@ export const usaInvitations: Invitation[] = [
   title: "Blue & Blush",
   category: "Gender Reveal",
   country: "us",
-  price: "$39",
   closedImage: "/Blue & Blush close.webp",
   openImage: "/Blue & Blush open ENG.webp",
   keywords: ["azul", "blush", "fiesta", "Gender Reveal"]
@@ -836,7 +747,6 @@ export const usaInvitations: Invitation[] = [
     title: "Annual Celebration",
     category: "Corporate",
     country: "us",
-    price: "$49",
     closedImage: "/Annual Celebration close.webp",
     openImage: "/Annual Celebration open ENG.webp",
     keywords: ["aniversario", "fiesta", "Corporate"]
@@ -845,7 +755,6 @@ export const usaInvitations: Invitation[] = [
     title: "Golden Legacy",
     category: "Corporate",
     country: "us",
-    price: "$49",
     closedImage: "/Golden Legacy close.webp",
     openImage: "/Golden Legacy open ENG.webp",
     keywords: ["legado", "dorado", "fiesta", "Corporate"]
@@ -854,7 +763,6 @@ export const usaInvitations: Invitation[] = [
     title: "New Horizons",
     category: "Corporate",
     country: "us",
-    price: "$49",
     closedImage: "/New Horizons close.webp",
     openImage: "/New Horizons open ENG.webp",
     keywords: ["nuevos", "horizontes", "fiesta", "Corporate"]
@@ -863,7 +771,6 @@ export const usaInvitations: Invitation[] = [
     title: "Royal Awards",
     category: "Corporate",
     country: "us",
-    price: "$49",
     closedImage: "/Royal Awards close.webp",
     openImage: "/Royal Awards open ENG.webp",
     keywords: ["premios", "royal", "fiesta", "Corporate"]
@@ -872,7 +779,6 @@ export const usaInvitations: Invitation[] = [
     title: "Convention",
     category: "Corporate",
     country: "us",
-    price: "$49",
     closedImage: "/Convention close.webp",
     openImage: "/Convention open ENG.webp",
     keywords: ["congreso", "fiesta", "Corporate"]
@@ -881,7 +787,6 @@ export const usaInvitations: Invitation[] = [
     title: "Noble Graduate",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Noble Graduate close.webp",
     openImage: "/Noble Graduate open ENG.webp",
     keywords: ["graduación", "fiesta", "Graduation"]
@@ -890,7 +795,6 @@ export const usaInvitations: Invitation[] = [
     title: "Academic Elegance",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Academic Elegance close.webp",
     openImage: "/Academic Elegance open ENG.webp",
     keywords: ["académica", "elegancia", "fiesta", "Graduation"]
@@ -899,7 +803,6 @@ export const usaInvitations: Invitation[] = [
     title: "Emerald Achievement",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Emerald Achievement close.webp",
     openImage: "/Emerald Achievement open ENG.webp",
     keywords: ["orgulloso", "logro", "fiesta", "Graduation"]
@@ -908,7 +811,6 @@ export const usaInvitations: Invitation[] = [
     title: "New Chapter",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/New Chapter close.webp",
     openImage: "/New Chapter open ENG.webp",
     keywords: ["nuevo", "capítulo", "fiesta", "Graduation"]
@@ -917,7 +819,6 @@ export const usaInvitations: Invitation[] = [
     title: "Proud Achievement",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Proud Achievement close.webp",
     openImage: "/Proud Achievement open ENG.webp",
     keywords: ["orgulloso", "logro", "fiesta", "Graduation"]
@@ -926,7 +827,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Graduation",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Blue Graduation close.webp",
     openImage: "/Blue Graduation open ENG.webp",
     keywords: ["azul", "graduación", "fiesta", "Graduation"]
@@ -935,7 +835,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Graduation",
     category: "Graduation",
     country: "us",
-    price: "$39",
     closedImage: "/Blush Graduation close.webp",
     openImage: "/Blush Graduation open ENG.webp",
     keywords: ["blush", "graduación", "fiesta", "Wedding"]
@@ -944,7 +843,6 @@ export const usaInvitations: Invitation[] = [
     title: "Serenity",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Serenity close.webp",
     openImage: "/Serenity open foto ENG.webp",
     keywords: ["serenidad", "matrimonio", "fiesta", "Wedding"]
@@ -953,7 +851,6 @@ export const usaInvitations: Invitation[] = [
     title: "Serenity",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Serenity close.webp",
     openImage: "/Serenity open ENG.webp",
     keywords: ["serenidad", "matrimonio", "fiesta", "Wedding"]
@@ -962,7 +859,6 @@ export const usaInvitations: Invitation[] = [
     title: "Pearl Blossom",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Pearl Blossom close.webp",
     openImage: "/Pearl Blossom open foto ENG.webp",
     keywords: ["perla", "florecer", "matrimonio", "fiesta", "Wedding"]
@@ -971,7 +867,6 @@ export const usaInvitations: Invitation[] = [
     title: "Pearl Blossom",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Pearl Blossom close.webp",
     openImage: "/Pearl Blossom open ENG.webp",
     keywords: ["perla", "florecer", "matrimonio", "fiesta", "Wedding"]
@@ -980,7 +875,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Romance",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Blush Romance close.webp",
     openImage: "/Blush Romance open foto ENG.webp",
     keywords: ["blush", "romance", "matrimonio", "fiesta", "Wedding"]
@@ -989,7 +883,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blush Romance",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Blush Romance close.webp",
     openImage: "/Blush Romance open ENG.webp",
     keywords: ["blush", "romance", "matrimonio", "fiesta", "Wedding"]
@@ -999,7 +892,6 @@ export const usaInvitations: Invitation[] = [
     title: "Silver Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Silver Wedding close.webp",
     openImage: "/Silver Wedding open foto ENG.webp",
     keywords: ["plata", "boda", "fiesta", "Wedding"]
@@ -1008,7 +900,6 @@ export const usaInvitations: Invitation[] = [
     title: "Silver Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Silver Wedding close.webp",
     openImage: "/Silver Wedding open ENG.webp",
     keywords: ["plata", "boda", "fiesta", "Wedding"]
@@ -1017,7 +908,6 @@ export const usaInvitations: Invitation[] = [
     title: "Gold Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Gold Wedding close.webp",
     openImage: "/Gold Wedding open foto ENG.webp",
     keywords: ["oro", "boda", "fiesta", "Wedding"]
@@ -1026,7 +916,6 @@ export const usaInvitations: Invitation[] = [
     title: "Gold Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Gold Wedding close.webp",
     openImage: "/Gold Wedding open ENG.webp",
     keywords: ["oro", "boda", "fiesta", "Wedding"]
@@ -1036,7 +925,6 @@ export const usaInvitations: Invitation[] = [
     title: "Golden Botanical",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Golden Botanical close.webp",
     openImage: "/Golden Botanical open foto ENG.webp",
     keywords: ["oro", "botánica", "matrimonio", "fiesta", "Wedding"]
@@ -1045,7 +933,6 @@ export const usaInvitations: Invitation[] = [
     title: "Golden Botanical",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Golden Botanical close.webp",
     openImage: "/Golden Botanical open ENG.webp",
     keywords: ["oro", "botánica", "matrimonio", "fiesta", "Wedding"]
@@ -1054,7 +941,6 @@ export const usaInvitations: Invitation[] = [
     title: "Sakura Romance",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Sakura Romance close.webp",
     openImage: "/Sakura Romance open foto ENG.webp",
     keywords: ["sakura", "romance", "matrimonio", "fiesta", "Weddings"]
@@ -1063,7 +949,6 @@ export const usaInvitations: Invitation[] = [
     title: "Sakura Romance",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Sakura Romance close.webp",
     openImage: "/Sakura Romance open ENG.webp",
   },
@@ -1071,7 +956,6 @@ export const usaInvitations: Invitation[] = [
     title: "Sakura Blossom",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Sakura Blossom close.webp",
     openImage: "/Sakura Blossom open foto ENG.webp",
   },
@@ -1079,7 +963,6 @@ export const usaInvitations: Invitation[] = [
     title: "Sakura Blossom",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Sakura Blossom close.webp",
     openImage: "/Sakura Blossom open ENG.webp",
   },
@@ -1087,7 +970,6 @@ export const usaInvitations: Invitation[] = [
     title: "Autumn Whisper",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Autumn Whisper close.webp",
     openImage: "/Autumn Whisper open foto ENG.webp",
     keywords: ["otoño", "susurro", "matrimonio", "fiesta", "Wedding"]
@@ -1096,7 +978,6 @@ export const usaInvitations: Invitation[] = [
     title: "Autumn Whisper",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Autumn Whisper close.webp",
     openImage: "/Autumn Whisper open ENG.webp",
     keywords: ["otoño", "susurro", "matrimonio", "fiesta", "Wedding"]
@@ -1105,7 +986,6 @@ export const usaInvitations: Invitation[] = [
     title: "Green Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Green Wedding close.webp",
     openImage: "/Green Wedding open foto ENG.webp",
     keywords: ["verde", "boda", "fiesta", "Wedding"]
@@ -1114,7 +994,6 @@ export const usaInvitations: Invitation[] = [
     title: "Green Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Green Wedding close.webp",
     openImage: "/Green Wedding open ENG.webp",
     keywords: ["verde", "boda", "fiesta", "Wedding"]
@@ -1123,7 +1002,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Blue Wedding close.webp",
     openImage: "/Blue Wedding open foto ENG.webp",
     keywords: ["azul", "boda", "fiesta", "Wedding"]
@@ -1132,7 +1010,6 @@ export const usaInvitations: Invitation[] = [
     title: "Blue Wedding",
     category: "Wedding",
     country: "us",
-    price: "$39",
     closedImage: "/Blue Wedding close.webp",
     openImage: "/Blue Wedding open ENG.webp",
     keywords: ["azul", "boda", "fiesta", "Wedding"]

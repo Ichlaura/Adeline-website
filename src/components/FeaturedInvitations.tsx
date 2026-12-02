@@ -59,22 +59,18 @@ const t = content[currentCountry];
    const items = [
     /*{
       title: "Emerald Luxury Wedding",
-      price: "$49",
       image: emeraldWedding,
     },
     {
       title: "Golden Romance",
-      price: "$49",
       image: goldenRomance,
     },
     {
       title: "Black Tie Luxury",
-      price: "$59",
       image: blackTieLuxury,
     },*/
     {
       title: "Royal Quinceañera",
-      price: "$49",
       image: royalQuinceanera,
     },
  
@@ -110,7 +106,7 @@ const t = content[currentCountry];
             <div className="featured-content">
               <h3>{item.title}</h3>
 
-              <span>Starting at {item.price}</span>
+              
 
               <button>View Design</button>
             </div>

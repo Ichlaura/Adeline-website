@@ -27,12 +27,9 @@ contact: {
 
 
 pricing: {
-  basic: "$60.000 COP",
-  standard: "$90.000 COP",
-  premium: "$160.000 COP",
 
 
-title: "Precios",
+title: "Planes",
 description:
   "Elige el paquete de invitación perfecto para tu evento especial.",
 back: "Inicio",
@@ -42,7 +39,6 @@ basicPlan: "Basic",
 standardPlan: "Standard",
 premiumPlan: "Premium",
 
-price: "Precio",
 
 multilingualInvitations: "Invitaciones multilingües",
 interactiveEnvelope: "Sobre interactivo",
@@ -100,13 +96,10 @@ advancedGiftSection:
 },
 
 pricing: {
-  basic: "S/ 50",
-  standard: "S/ 80",
-  premium: "S/ 150",
 
  
 
-title: "Precios",
+title: "Planes",
 description:
   "Elige el paquete de invitación perfecto para tu evento especial.",
 back: "Inicio",
@@ -116,7 +109,6 @@ basicPlan: "Basic",
 standardPlan: "Standard",
 premiumPlan: "Premium",
 
-price: "Precio",
 
 
 multilingualInvitations: "Invitaciones multilingües",
@@ -180,13 +172,10 @@ contact: {
 
 
 pricing: {
-  basic: "MX$300",
-  standard: "MX$500",
-  premium: "MX$800",
 
 
 
-title: "Precios",
+title: "Planes",
 description:
   "Elige el paquete de invitación perfecto para tu evento especial.",
 back: "Inicio",
@@ -196,7 +185,6 @@ basicPlan: "Basic",
 standardPlan: "Standard",
 premiumPlan: "Premium",
 
-price: "Precio",
 
 
 multilingualInvitations: "Invitaciones multilingües",
@@ -256,13 +244,10 @@ contact: {
 
 
 pricing: {
-  basic: "US$30",
-  standard: "US$50",
-  premium: "US$80",
 
  
 
-title: "Pricing",
+title: "Plans",
 description:
   "Choose the perfect invitation package for your special event.",
 back: "Home",
@@ -272,7 +257,6 @@ basicPlan: "Basic",
 standardPlan: "Standard",
 premiumPlan: "Premium",
 
-price: "Price",
 
 
 multilingualInvitations: "Multilingual invitations",
@@ -335,11 +319,8 @@ contact: {
 
 
 pricing: {
-  basic: "US$30",
-  standard: "US$50",
-  premium: "US$80",
 
- title: "料金",
+ title: "プラン",
 description:
   "特別なイベントにぴったりの招待状プランをお選びください。",
 back: "ホーム",
@@ -349,7 +330,6 @@ basicPlan: "ベーシック",
 standardPlan: "スタンダード",
 premiumPlan: "プレミアム",
 
-price: "料金",
 
 
 multilingualInvitations: "多言語対応の招待状",

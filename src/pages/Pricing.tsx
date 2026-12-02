@@ -58,15 +58,8 @@ function Pricing({ settings }: Props) {
   </thead>
 
   <tbody>
-    <tr>
-      <td>{settings.pricing.price}</td>
-      <td>{settings.pricing.basic}</td>
-      <td>{settings.pricing.standard}</td>
-      <td>{settings.pricing.premium}</td>
-    </tr>
 
-
-
+ 
 
     <tr>
       <td>{settings.pricing.interactiveEnvelope}</td>
